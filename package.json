@@ -1,0 +1,13 @@
+{
+  "name": "opencode-projectid-fix",
+  "version": "0.1.0",
+  "description": "Fixes OpenCode setting the wrong project id to sessions.",
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "projects",
+    "sessions"
+  ]
+}
